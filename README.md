@@ -18,7 +18,7 @@ Using `gcc` (with warnings enabled so bugs don't sneak past):
 ```bash
 gcc -Wall -Wextra -std=c17 path/to/program.c -o program
 ./program
----
+```
 
 ## License
 

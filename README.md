@@ -18,3 +18,15 @@ Using `gcc` (with warnings enabled so bugs don't sneak past):
 ```bash
 gcc -Wall -Wextra -std=c17 path/to/program.c -o program
 ./program
+---
+
+## License
+
+This project is open-source and available under the [MIT License](LICENSE). Feel free to fork, modify, and use it for your own learning needs.
+
+<br>
+
+<p align="center">
+  <b>Built by a curious mess</b><br>
+  <sub>Laziness is the mother of automation.</sub>
+</p>

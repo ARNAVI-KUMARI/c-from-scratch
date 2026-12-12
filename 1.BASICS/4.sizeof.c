@@ -1,3 +1,4 @@
+//EXPLORING THE "SIZEOF" FUNCTION.
 #include <stdio.h>
 int main()
 {
